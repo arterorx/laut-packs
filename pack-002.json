@@ -1,0 +1,122 @@
+{
+  "topic": "it",
+  "level": "b1",
+  "blocks": [
+    {
+      "id": "it.b1.b13",
+      "number": 13,
+      "title": "Ждём другую команду",
+      "chunks": [
+        {
+          "id": "it.b1.b13.c1",
+          "kind": "speak",
+          "de": "Ohne euren Endpoint kommen wir grad nicht weiter.",
+          "ru": "Без вашего эндпоинта мы сейчас застряли.",
+          "note": "grad = gerade (разг.); weiterkommen — продвинуться"
+        },
+        {
+          "id": "it.b1.b13.c2",
+          "kind": "speak",
+          "de": "Könnt ihr uns ungefähr sagen, wann das fertig ist?",
+          "ru": "Можете примерно сказать, когда это будет готово?"
+        },
+        {
+          "id": "it.b1.b13.c3",
+          "kind": "speak",
+          "de": "Können wir uns erst mal auf eine Zwischenlösung einigen?",
+          "ru": "Можем пока договориться о временном решении?",
+          "note": "sich auf etwas einigen — договориться о чём-то"
+        },
+        {
+          "id": "it.b1.b13.c4",
+          "kind": "hear",
+          "de": "Das steht bei uns erst fürs nächste Quartal auf der Roadmap.",
+          "ru": "У нас это в планах только на следующий квартал.",
+          "note": "fürs = für das (разг.)"
+        },
+        {
+          "id": "it.b1.b13.c5",
+          "kind": "hear",
+          "de": "Wenn's so dringend ist, müsst ihr das über eure Teamleitung eskalieren.",
+          "ru": "Если это так срочно, вам нужно эскалировать это через вашего тимлида."
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "me",
+          "de": "Hey, kurze Frage zu eurem Endpoint für die Bestellungen.",
+          "ru": "Привет, короткий вопрос по вашему эндпоинту для заказов."
+        },
+        {
+          "role": "partner",
+          "de": "Ja? Was gibt's?",
+          "ru": "Да? Что такое?"
+        },
+        {
+          "role": "me",
+          "de": "Ohne euren Endpoint kommen wir grad nicht weiter. Könnt ihr uns ungefähr sagen, wann das fertig ist?",
+          "ru": "Без вашего эндпоинта мы сейчас застряли. Можете примерно сказать, когда это будет готово?"
+        },
+        {
+          "role": "partner",
+          "de": "Puh. Das steht bei uns erst fürs nächste Quartal auf der Roadmap.",
+          "ru": "Уф. У нас это в планах только на следующий квартал."
+        },
+        {
+          "role": "me",
+          "de": "Okay. Können wir uns erst mal auf eine Zwischenlösung einigen? Bis dahin arbeiten wir mit Testdaten.",
+          "ru": "Ладно. Можем пока договориться о временном решении? До тех пор мы поработаем с тестовыми данными."
+        },
+        {
+          "role": "partner",
+          "de": "Klingt gut. Ich schick euch heute noch 'n Beispiel, wie die Antwort aussieht.",
+          "ru": "Звучит хорошо. Я ещё сегодня пришлю вам пример того, как выглядит ответ."
+        }
+      ],
+      "scene": [
+        {
+          "role": "partner",
+          "de": "Hey, du wolltest was wegen der Bestellungen?",
+          "ru": "Привет, ты что-то хотел насчёт заказов?"
+        },
+        {
+          "role": "me",
+          "de": "Ja. Ohne euren Endpoint kommen wir grad nicht weiter.",
+          "ru": "Да. Без вашего эндпоинта мы сейчас застряли.",
+          "alternatives": [
+            "Ja, wir warten noch auf eure Schnittstelle.",
+            "Ja, ohne eure Schnittstelle kommen wir nicht weiter."
+          ]
+        },
+        {
+          "role": "partner",
+          "de": "Ach so, ja. Das ist bei uns aber erst nach dem Freeze dran, und dann müssen wir's eh noch mit dem Security-Team abstimmen.",
+          "ru": "А, да. Но у нас до этого дойдёт только после фриза, а потом нам всё равно надо согласовать это с безопасниками."
+        },
+        {
+          "role": "me",
+          "de": "Moment, was meinst du mit Freeze? Wann ist das ungefähr?",
+          "ru": "Подожди, что ты имеешь в виду под фризом? Когда это примерно?",
+          "alternatives": [
+            "Entschuldigung, wann ist das ungefähr?",
+            "Wie bitte? Wann wäre das ungefähr?"
+          ]
+        },
+        {
+          "role": "partner",
+          "de": "Code Freeze vor dem großen Release. Also realistisch Mitte nächsten Monats.",
+          "ru": "Заморозка кода перед большим релизом. То есть реально — середина следующего месяца."
+        },
+        {
+          "role": "me",
+          "de": "Okay. Dann arbeiten wir bis dahin erst mal mit Testdaten.",
+          "ru": "Ладно. Тогда до тех пор поработаем с тестовыми данными.",
+          "alternatives": [
+            "Dann nehmen wir bis dahin Testdaten.",
+            "Okay, bis dahin arbeiten wir mit Testdaten."
+          ]
+        }
+      ]
+    }
+  ]
+}

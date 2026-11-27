@@ -1,0 +1,122 @@
+{
+  "topic": "it",
+  "level": "a2",
+  "blocks": [
+    {
+      "id": "it.a2.b13",
+      "number": 13,
+      "title": "Задача готова: что дальше",
+      "chunks": [
+        {
+          "id": "it.a2.b13.c1",
+          "kind": "speak",
+          "de": "Ich bin mit dem Ticket fertig.",
+          "ru": "Я закончил(а) с тикетом.",
+          "note": "mit etwas fertig sein — закончить что-то"
+        },
+        {
+          "id": "it.a2.b13.c2",
+          "kind": "speak",
+          "de": "Welches Ticket soll ich jetzt nehmen?",
+          "ru": "Какой тикет мне теперь взять?"
+        },
+        {
+          "id": "it.a2.b13.c3",
+          "kind": "hear",
+          "de": "Ist dein Pull Request schon drin?",
+          "ru": "Твой пул-реквест уже в main?",
+          "note": "drin sein (разг.) — здесь: уже влит в main"
+        },
+        {
+          "id": "it.a2.b13.c4",
+          "kind": "hear",
+          "de": "Mach das Ticket bitte zu.",
+          "ru": "Закрой, пожалуйста, тикет.",
+          "note": "zumachen — закрыть; отделяемая приставка: mach … zu"
+        },
+        {
+          "id": "it.a2.b13.c5",
+          "kind": "hear",
+          "de": "Nimm einfach das nächste Ticket vom Board.",
+          "ru": "Просто возьми следующий тикет с доски."
+        }
+      ],
+      "dialogue": [
+        {
+          "role": "me",
+          "de": "Ich bin mit dem Ticket fertig.",
+          "ru": "Я закончил с тикетом."
+        },
+        {
+          "role": "partner",
+          "de": "Super! Ist dein Pull Request schon drin?",
+          "ru": "Супер! Твой пул-реквест уже в main?"
+        },
+        {
+          "role": "me",
+          "de": "Ja, seit heute Morgen.",
+          "ru": "Да, ещё утром."
+        },
+        {
+          "role": "partner",
+          "de": "Gut. Dann mach das Ticket bitte zu.",
+          "ru": "Хорошо. Тогда закрой, пожалуйста, тикет."
+        },
+        {
+          "role": "me",
+          "de": "Mach ich. Welches Ticket soll ich jetzt nehmen?",
+          "ru": "Сделаю. Какой тикет мне теперь взять?"
+        },
+        {
+          "role": "partner",
+          "de": "Nimm einfach das nächste Ticket vom Board.",
+          "ru": "Просто возьми следующий тикет с доски."
+        }
+      ],
+      "scene": [
+        {
+          "role": "partner",
+          "de": "Na, wie läuft's mit dem Login?",
+          "ru": "Ну что, как там с логином?"
+        },
+        {
+          "role": "me",
+          "de": "Gut. Ich bin mit dem Ticket fertig.",
+          "ru": "Хорошо. Я закончил с тикетом.",
+          "alternatives": [
+            "Das Ticket ist fertig.",
+            "Ich bin jetzt fertig."
+          ]
+        },
+        {
+          "role": "partner",
+          "de": "Super. Und der PR? Ist der schon drin?",
+          "ru": "Супер. А PR? Он уже в main?"
+        },
+        {
+          "role": "me",
+          "de": "Entschuldigung, meinst du den Pull Request?",
+          "ru": "Извини, ты про пул-реквест?",
+          "alternatives": [
+            "Wie bitte? Was meinst du?",
+            "Entschuldigung, was meinst du?"
+          ]
+        },
+        {
+          "role": "partner",
+          "de": "Ja, genau. Wenn er drin ist, mach das Ticket bitte zu.",
+          "ru": "Да, именно. Когда он будет в main, закрой, пожалуйста, тикет."
+        },
+        {
+          "role": "me",
+          "de": "Er ist schon drin. Welches Ticket soll ich jetzt nehmen?",
+          "ru": "Он уже в main. Какой тикет мне теперь взять?",
+          "alternatives": [
+            "Ja, er ist schon drin.",
+            "Welches Ticket nehme ich jetzt?"
+          ]
+        }
+      ]
+    }
+  ]
+}

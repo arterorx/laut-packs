@@ -1,0 +1,6 @@
+{
+  "packs": [
+    { "id": "pack-001", "file": "pack-001.json", "minAppBuild": 4 },
+    { "id": "pack-002", "file": "pack-002.json", "minAppBuild": 4 }
+  ]
+}
