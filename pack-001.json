@@ -45,7 +45,7 @@
         {
           "role": "me",
           "de": "Ich bin mit dem Ticket fertig.",
-          "ru": "Я закончил с тикетом."
+          "ru": "Я закончил(а) с тикетом."
         },
         {
           "role": "partner",
@@ -82,7 +82,7 @@
         {
           "role": "me",
           "de": "Gut. Ich bin mit dem Ticket fertig.",
-          "ru": "Хорошо. Я закончил с тикетом.",
+          "ru": "Хорошо. Я закончил(а) с тикетом.",
           "alternatives": [
             "Das Ticket ist fertig.",
             "Ich bin jetzt fertig."
